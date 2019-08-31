@@ -5,5 +5,8 @@ toc::[]
 == dkim record sample
 https://help.returnpath.com/hc/en-us/articles/222481088-DKIM-DNS-record-overview
 
+== How DKIM work?
+https://www.sparkpost.com/resources/email-explained/dkim-domainkeys-identified-mail/
+
 == Sasl test
 http://www.postfix.org/SASL_README.html
