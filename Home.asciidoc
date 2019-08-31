@@ -18,3 +18,8 @@ http://www.postfix.org/SASL_README.html
 +++
 docker run --rm -v $(pwd)/letsencrypt:/etc/letsencrypt -ti certbot/certbot certonly --agree-tos --manual --preferred-challenges dns --server https://acme-v02.api.letsencrypt.org/directory --manual-public-ip-logging-ok -d "*.example.com"
 +++
+
+* auto renew
+```
+--force-renewal
+```
