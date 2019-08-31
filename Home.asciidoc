@@ -1,6 +1,10 @@
 :toc:
 :toc-placement!:
+:source-highlighter: rouge
+:rouge-linenums-mode: table
+
 toc::[]
+
 
 == dkim record sample
 https://help.returnpath.com/hc/en-us/articles/222481088-DKIM-DNS-record-overview
