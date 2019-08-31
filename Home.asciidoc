@@ -5,12 +5,17 @@
 
 toc::[]
 
+== DKIM
 
-== dkim record sample
+=== dkim record sample
 https://help.returnpath.com/hc/en-us/articles/222481088-DKIM-DNS-record-overview
 
-== How DKIM work?
+=== How DKIM work?
 https://www.sparkpost.com/resources/email-explained/dkim-domainkeys-identified-mail/
+
+=== DKIM test
+https://www.appmaildev.com/en/dkim
+
 
 == Postfix version
 postconf mail_version
