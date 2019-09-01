@@ -14,7 +14,7 @@ https://help.returnpath.com/hc/en-us/articles/222481088-DKIM-DNS-record-overview
 ==== How DKIM work?
 https://www.sparkpost.com/resources/email-explained/dkim-domainkeys-identified-mail/
 
-=== SPF
+=== SPF (Sender Policy Framework)
 
 
 == Postfix version
