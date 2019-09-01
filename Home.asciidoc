@@ -17,6 +17,7 @@ https://www.sparkpost.com/resources/email-explained/dkim-domainkeys-identified-m
 === SPF (Sender Policy Framework)
 https://www.spf-record.com/generator
 
+=== DMARC (Domain-based Message Authentication, Reporting and Conformance)
 
 
 == Postfix version
