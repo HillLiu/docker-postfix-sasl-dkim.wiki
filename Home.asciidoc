@@ -20,6 +20,8 @@ https://www.spf-record.com/generator
 === DMARC (Domain-based Message Authentication, Reporting and Conformance)
 * Generator
 ** https://mxtoolbox.com/DMARCRecordGenerator.aspx
+* Explain parameter
+** http://www.zytrax.com/books/dns/ch9/dmarc.html
 
 == Postfix version
 postconf mail_version
