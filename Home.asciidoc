@@ -18,7 +18,8 @@ https://www.sparkpost.com/resources/email-explained/dkim-domainkeys-identified-m
 https://www.spf-record.com/generator
 
 === DMARC (Domain-based Message Authentication, Reporting and Conformance)
-
+* Generator
+** https://mxtoolbox.com/DMARCRecordGenerator.aspx
 
 == Postfix version
 postconf mail_version
