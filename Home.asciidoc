@@ -6,7 +6,7 @@
 toc::[]
 
 == Spam mechanism
-=== DKIM
+=== DKIM (DomainKeys Identified Mail)
 
 ==== dkim record sample
 https://help.returnpath.com/hc/en-us/articles/222481088-DKIM-DNS-record-overview
