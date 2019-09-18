@@ -15,7 +15,10 @@ https://help.returnpath.com/hc/en-us/articles/222481088-DKIM-DNS-record-overview
 https://www.sparkpost.com/resources/email-explained/dkim-domainkeys-identified-mail/
 
 === SPF (Sender Policy Framework)
-https://www.spf-record.com/generator
+* Generator
+** https://www.spf-record.com/generator
+* Explain
+** https://postmarkapp.com/blog/explaining-spf
 
 === DMARC (Domain-based Message Authentication, Reporting and Conformance)
 * Generator
