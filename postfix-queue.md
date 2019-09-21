@@ -4,4 +4,5 @@ cd a
 mailq | grep "^[A-F0-9]" | awk '{ gsub("*","",$1); print $1 }' | xargs -I{} sh -c 'postcat -q $1 > $1' sh {}
 tar zcvf a.tar.gz ./a
 docker cp docker-postfix-sasl-dkim_mail_1:/tmp/a.tar.gz ./
+docker cp ./a.tar.gz docker-postfix-sasl-dkim_mail_1:/tmp
 ```
