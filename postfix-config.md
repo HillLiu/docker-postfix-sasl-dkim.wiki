@@ -1,0 +1,1 @@
+http://www.postfix.org/postconf.5.html#default_extra_recipient_limit
