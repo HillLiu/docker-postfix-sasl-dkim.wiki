@@ -12,3 +12,6 @@ docker cp ./a.tar.gz docker-postfix-sasl-dkim_mail_1:/tmp
 ```
 ls -la |grep "^-" |awk 'END {print "Number of files: " NR}'
 ```
+
+## count mail queue
+mailq | grep -c "^[A-F0-9]"
