@@ -1,0 +1,1 @@
+https://www.haproxy.com/blog/efficient-smtp-relay-infrastructure-with-postfix-and-load-balancers/#haproxy
