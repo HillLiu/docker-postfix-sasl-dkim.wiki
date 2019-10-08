@@ -11,5 +11,8 @@ https://www.haproxy.com/blog/efficient-smtp-relay-infrastructure-with-postfix-an
 == health check
 https://www.haproxy.com/documentation/aloha/10-0/traffic-management/lb-layer7/health-checks/
 
+=== smtpchk alternative
+https://github.com/haraka/Haraka/issues/2445#issuecomment-443830842
+
 == parameters explain
 https://www.cnblogs.com/dkblog/archive/2012/03/13/2393321.html
