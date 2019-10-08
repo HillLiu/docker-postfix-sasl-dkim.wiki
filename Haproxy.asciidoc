@@ -1,1 +1,15 @@
+:toc:
+:toc-placement!:
+:source-highlighter: rouge
+:rouge-linenums-mode: table
+
+toc::[]
+
+== postfix sample
 https://www.haproxy.com/blog/efficient-smtp-relay-infrastructure-with-postfix-and-load-balancers/#haproxy
+
+== health check
+https://www.haproxy.com/documentation/aloha/10-0/traffic-management/lb-layer7/health-checks/
+
+== parameters explain
+https://www.cnblogs.com/dkblog/archive/2012/03/13/2393321.html
