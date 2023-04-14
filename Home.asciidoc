@@ -47,7 +47,9 @@ docker run --rm -v $(pwd)/letsencrypt:/etc/letsencrypt -ti certbot/certbot certo
 https://www.appmaildev.com/en/dkim
 
 === Google mx test
-https://toolbox.googleapps.com/apps/checkmx/
+* https://toolbox.googleapps.com/apps/checkmx/
+* DKIM selectors
+   * https://support.google.com/a/answer/11611356
 
 === Mail Score
 https://www.mail-tester.com/
